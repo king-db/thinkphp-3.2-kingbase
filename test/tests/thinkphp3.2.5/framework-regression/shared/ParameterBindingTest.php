@@ -28,7 +28,7 @@ class ParameterBindingTest extends ParameterBindingBoundaryFixture787700fb
             } catch (\PDOException $exception) {
                 $diagnostic = $exception->getMessage();
             }
-            $this->assertTrue((bool) preg_match('/(?:HY093|08P01|\bparameter\b|绑定消息[^\n]*参数)/i', $diagnostic),
+            $this->assertTrue((bool) preg_match('/(?:HY093|08P01|\bparameters?\b|绑定消息[^\n]*参数)/i', $diagnostic),
                 '诊断应指向参数绑定：' . $diagnostic);
         });
     }

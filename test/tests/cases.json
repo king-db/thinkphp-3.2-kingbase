@@ -222,7 +222,7 @@
       "execution": "integration",
       "title": "批量新增绑定 NULL",
       "section": "SQL 生成与执行",
-      "sha256": "056e5b092e02dc45c6cbae5cc157e295de4cdba73c5799c5b54c3d3e09fb3450",
+      "sha256": "34f7787dcbc586b74bd68bac0b409ce57e1642c10424cf3437dfa1c759207056",
       "original_id": null,
       "catalog": {
         "scenario": "适配写入路径保留显式命名参数，对照直接传入 NULL 和普通文本。",
@@ -249,7 +249,7 @@
       "execution": "integration",
       "title": "存储过程调用保持连接错误模式",
       "section": "存储过程与结果集",
-      "sha256": "0b7ec4683728c8f77f28f461fab5ee109842311fa878050e56b6389ad679ced2",
+      "sha256": "324b12bfadd0795b2d16272f456e57512b32177f44b520fd89b29ebc6fe3613a",
       "original_id": null,
       "catalog": {
         "scenario": "检查预览、预处理失败、空结果和正常返回后同一连接的 PDO 错误模式。",
@@ -278,7 +278,7 @@
       "execution": "integration",
       "title": "同一连接编号在模式错配后重试",
       "section": "连接与会话",
-      "sha256": "d09f6fdd2f1f59ce18fcd17d698e294e103b4943803bfa6eec98b0514fd5797f",
+      "sha256": "5d96add761312e38a484f68a516e603190a1e744f12962bdd632efdbdcbed2a7",
       "original_id": null,
       "catalog": {
         "scenario": "先建立模式错配的连接，再以正确配置在原编号重试。",
@@ -307,7 +307,7 @@
       "execution": "integration",
       "title": "初始化会话查询失败后的重试",
       "section": "连接与会话",
-      "sha256": "d09f6fdd2f1f59ce18fcd17d698e294e103b4943803bfa6eec98b0514fd5797f",
+      "sha256": "5d96add761312e38a484f68a516e603190a1e744f12962bdd632efdbdcbed2a7",
       "original_id": null,
       "catalog": {
         "scenario": "模拟初始化查询返回 false，保留原连接编号并重试。",
@@ -336,7 +336,7 @@
       "execution": "integration",
       "title": "字段读取前的会话查询失败",
       "section": "连接与会话",
-      "sha256": "d09f6fdd2f1f59ce18fcd17d698e294e103b4943803bfa6eec98b0514fd5797f",
+      "sha256": "5d96add761312e38a484f68a516e603190a1e744f12962bdd632efdbdcbed2a7",
       "original_id": null,
       "catalog": {
         "scenario": "模拟读取当前 Schema 的语句返回 false。",
@@ -363,7 +363,7 @@
       "execution": "integration",
       "title": "读写分离下固定事务连接",
       "section": "事务与数据类型",
-      "sha256": "7432e08fc3793525fc85f1b50712f3a2b59c97251eed2dab7199ef816e9a7966",
+      "sha256": "6d6e9bb6ccdd90aeccdb3901618aaacea66ab7ab198901105a799a526bbb0fff",
       "original_id": null,
       "catalog": {
         "scenario": "分别验证事务内读取、嵌套提交和外层提交或回滚后的连接路由。",
@@ -390,7 +390,7 @@
       "execution": "integration",
       "title": "诊断工具失败提示与空口令处理",
       "section": "连接与会话",
-      "sha256": "a9d5a62b8cbb4f476f94b71038bc032f4bcda47ef3027b298f54405706f3b07b",
+      "sha256": "f5e6b92ff1f9763aeb02816e1f12c5abedebda5fa05947b061a1092cbdbf19b5",
       "original_id": null,
       "catalog": {
         "scenario": "指定不可连接的地址，分别使用非空和空口令执行诊断。",
@@ -417,7 +417,7 @@
       "execution": "integration",
       "title": "BLOB 十六进制表达式更新",
       "section": "事务与数据类型",
-      "sha256": "de648b6fb5d26f22f782c8c2ddf2b2ed36ee2b800e1366ebb6016cedd5ed7fe4",
+      "sha256": "2ed475816f85bd9c848c8223738bce32adec4c0386f5b64f244c2aeb4ea7fc3e",
       "original_id": null,
       "catalog": {
         "scenario": "对 BLOB 列以十六进制表达式更新，用独立连接回读。",
@@ -444,7 +444,7 @@
       "execution": "integration",
       "title": "BLOB 重复别名与列元数据读取",
       "section": "事务与数据类型",
-      "sha256": "de648b6fb5d26f22f782c8c2ddf2b2ed36ee2b800e1366ebb6016cedd5ed7fe4",
+      "sha256": "2ed475816f85bd9c848c8223738bce32adec4c0386f5b64f244c2aeb4ea7fc3e",
       "original_id": null,
       "catalog": {
         "scenario": "模拟重复别名和列元数据无法读取的结果集。",
@@ -471,7 +471,7 @@
       "execution": "integration",
       "title": "FLOAT 列在不同查询选项下的返回格式",
       "section": "事务与数据类型",
-      "sha256": "dcba541ab5d1475c6c8f5e1f2df5dc38c9615cf2395016f6d07840b6f7b00f4d",
+      "sha256": "9e267b4a54d371b0f774674ecf871cd6a8f73fc7ff0cbcabf70eab53d70b7992",
       "original_id": null,
       "catalog": {
         "scenario": "对比普通查询、索引提示、注释及筛选条件文本包含关键字的投影。",
@@ -498,7 +498,7 @@
       "execution": "integration",
       "title": "按限定名、别名及同库三段表名读取字段",
       "section": "元数据与主键",
-      "sha256": "f94187f85faffee7858a6fcec186d9f2e3acea615c92f851edc5bdf9f8db5c6b",
+      "sha256": "eef5cdbbc3116ccd57620a21763fc88367af9f73338597117d9e2a7d089b3261",
       "original_id": null,
       "catalog": {
         "scenario": "对两个 Schema 下的同名表传入方括号限定名、双引号限定名、带别名的限定名和同库三段表名，并核对跨库名不会误读本库同名表。",
@@ -666,7 +666,7 @@
       "execution": "integration",
       "title": "TINYBLOB 绑定写入与查询",
       "section": "事务与数据类型",
-      "sha256": "de648b6fb5d26f22f782c8c2ddf2b2ed36ee2b800e1366ebb6016cedd5ed7fe4",
+      "sha256": "2ed475816f85bd9c848c8223738bce32adec4c0386f5b64f244c2aeb4ea7fc3e",
       "original_id": null,
       "package_role": "adapter-points",
       "previous_class": "KingbaseTestSuite\\ThinkPHP32\\AdapterPoints\\MysqlBinaryFieldTest"
@@ -689,7 +689,7 @@
       "execution": "integration",
       "title": "MEDIUMBLOB 绑定写入与查询",
       "section": "事务与数据类型",
-      "sha256": "de648b6fb5d26f22f782c8c2ddf2b2ed36ee2b800e1366ebb6016cedd5ed7fe4",
+      "sha256": "2ed475816f85bd9c848c8223738bce32adec4c0386f5b64f244c2aeb4ea7fc3e",
       "original_id": null,
       "package_role": "adapter-points",
       "previous_class": "KingbaseTestSuite\\ThinkPHP32\\AdapterPoints\\MysqlBinaryFieldTest"
@@ -712,7 +712,7 @@
       "execution": "integration",
       "title": "LONGBLOB 绑定写入与查询",
       "section": "事务与数据类型",
-      "sha256": "de648b6fb5d26f22f782c8c2ddf2b2ed36ee2b800e1366ebb6016cedd5ed7fe4",
+      "sha256": "2ed475816f85bd9c848c8223738bce32adec4c0386f5b64f244c2aeb4ea7fc3e",
       "original_id": null,
       "package_role": "adapter-points",
       "previous_class": "KingbaseTestSuite\\ThinkPHP32\\AdapterPoints\\MysqlBinaryFieldTest"
@@ -1141,7 +1141,7 @@
       "execution": "integration",
       "title": "普通 FLOAT 精度与不舍入的查询表达式",
       "section": "事务与数据类型",
-      "sha256": "dcba541ab5d1475c6c8f5e1f2df5dc38c9615cf2395016f6d07840b6f7b00f4d",
+      "sha256": "9e267b4a54d371b0f774674ecf871cd6a8f73fc7ff0cbcabf70eab53d70b7992",
       "original_id": null,
       "package_role": "adapter-points",
       "previous_method": "testMysqlFloatPrecision"
@@ -1849,7 +1849,7 @@
       "execution": "integration",
       "title": "SQL Server 字段约束及目录键大小写",
       "section": "元数据与主键",
-      "sha256": "f94187f85faffee7858a6fcec186d9f2e3acea615c92f851edc5bdf9f8db5c6b",
+      "sha256": "eef5cdbbc3116ccd57620a21763fc88367af9f73338597117d9e2a7d089b3261",
       "original_id": "2.4.9",
       "package_role": "adapter-points"
     },
@@ -1921,7 +1921,7 @@
       "execution": "integration",
       "title": "BLOB字段完整保存数据",
       "section": "事务与数据类型",
-      "sha256": "de648b6fb5d26f22f782c8c2ddf2b2ed36ee2b800e1366ebb6016cedd5ed7fe4",
+      "sha256": "2ed475816f85bd9c848c8223738bce32adec4c0386f5b64f244c2aeb4ea7fc3e",
       "original_id": "2.5.3",
       "package_role": "adapter-points",
       "previous_class": "KingbaseTestSuite\\ThinkPHP32\\AdapterPoints\\MysqlBinaryFieldTest"
@@ -1944,7 +1944,7 @@
       "execution": "integration",
       "title": "BLOB字段查询返回字符串",
       "section": "事务与数据类型",
-      "sha256": "de648b6fb5d26f22f782c8c2ddf2b2ed36ee2b800e1366ebb6016cedd5ed7fe4",
+      "sha256": "2ed475816f85bd9c848c8223738bce32adec4c0386f5b64f244c2aeb4ea7fc3e",
       "original_id": "2.5.4",
       "package_role": "adapter-points",
       "previous_class": "KingbaseTestSuite\\ThinkPHP32\\AdapterPoints\\MysqlBinaryFieldTest"
@@ -1967,7 +1967,7 @@
       "execution": "integration",
       "title": "MySQL查询返回PHP类型",
       "section": "事务与数据类型",
-      "sha256": "dcba541ab5d1475c6c8f5e1f2df5dc38c9615cf2395016f6d07840b6f7b00f4d",
+      "sha256": "9e267b4a54d371b0f774674ecf871cd6a8f73fc7ff0cbcabf70eab53d70b7992",
       "original_id": "2.5.7",
       "package_role": "adapter-points",
       "previous_method": "testMysqlScalarReturnTypes"
@@ -2051,7 +2051,7 @@
       "execution": "integration",
       "title": "SQL Server默认整数返回类型",
       "section": "事务与数据类型",
-      "sha256": "dcba541ab5d1475c6c8f5e1f2df5dc38c9615cf2395016f6d07840b6f7b00f4d",
+      "sha256": "9e267b4a54d371b0f774674ecf871cd6a8f73fc7ff0cbcabf70eab53d70b7992",
       "original_id": "2.5.9",
       "package_role": "adapter-points",
       "previous_method": "testSqlsrvDefaultIntegerReturn"
@@ -2074,7 +2074,7 @@
       "execution": "integration",
       "title": "显式限定Schema的同名表元数据",
       "section": "元数据与主键",
-      "sha256": "f94187f85faffee7858a6fcec186d9f2e3acea615c92f851edc5bdf9f8db5c6b",
+      "sha256": "eef5cdbbc3116ccd57620a21763fc88367af9f73338597117d9e2a7d089b3261",
       "original_id": null,
       "catalog": {
         "scenario": "对两个可见Schema中的同名表分别按限定表名读取字段",
@@ -2104,7 +2104,7 @@
       "execution": "integration",
       "title": "未限定Schema的同名表元数据",
       "section": "元数据与主键",
-      "sha256": "f94187f85faffee7858a6fcec186d9f2e3acea615c92f851edc5bdf9f8db5c6b",
+      "sha256": "eef5cdbbc3116ccd57620a21763fc88367af9f73338597117d9e2a7d089b3261",
       "original_id": null,
       "catalog": {
         "scenario": "不限定Schema，比较当前连接实际访问的表与字段元数据",
@@ -6996,7 +6996,7 @@
       "execution": "integration",
       "title": "按名绑定不依赖参数数组顺序",
       "section": "SQL生成与执行",
-      "sha256": "e924d990af67428c381db8986d9d5ce4ebeaf1a8c37e42857c53815e1c1d6d9e",
+      "sha256": "11501fd9ff3801ec813ef9d664504f3b33ac1d64dfd145c883701212c5e4f590",
       "original_id": null,
       "catalog": {
         "kind": "边界",
@@ -7037,7 +7037,7 @@
       "execution": "integration",
       "title": "参数名大小写区分",
       "section": "SQL生成与执行",
-      "sha256": "e924d990af67428c381db8986d9d5ce4ebeaf1a8c37e42857c53815e1c1d6d9e",
+      "sha256": "11501fd9ff3801ec813ef9d664504f3b33ac1d64dfd145c883701212c5e4f590",
       "original_id": null,
       "catalog": {
         "kind": "边界",
@@ -7078,7 +7078,7 @@
       "execution": "integration",
       "title": "字符串中的占位符样式保持原样",
       "section": "SQL生成与执行",
-      "sha256": "e924d990af67428c381db8986d9d5ce4ebeaf1a8c37e42857c53815e1c1d6d9e",
+      "sha256": "11501fd9ff3801ec813ef9d664504f3b33ac1d64dfd145c883701212c5e4f590",
       "original_id": null,
       "catalog": {
         "kind": "边界",
@@ -7119,7 +7119,7 @@
       "execution": "integration",
       "title": "行注释中的占位符样式不参与绑定",
       "section": "SQL生成与执行",
-      "sha256": "e924d990af67428c381db8986d9d5ce4ebeaf1a8c37e42857c53815e1c1d6d9e",
+      "sha256": "11501fd9ff3801ec813ef9d664504f3b33ac1d64dfd145c883701212c5e4f590",
       "original_id": null,
       "catalog": {
         "kind": "边界",
@@ -7160,7 +7160,7 @@
       "execution": "integration",
       "title": "块注释中的占位符样式不参与绑定",
       "section": "SQL生成与执行",
-      "sha256": "e924d990af67428c381db8986d9d5ce4ebeaf1a8c37e42857c53815e1c1d6d9e",
+      "sha256": "11501fd9ff3801ec813ef9d664504f3b33ac1d64dfd145c883701212c5e4f590",
       "original_id": null,
       "catalog": {
         "kind": "边界",
@@ -7241,7 +7241,7 @@
       "execution": "integration",
       "title": "算术表达式中的两个绑定参数",
       "section": "SQL生成与执行",
-      "sha256": "e924d990af67428c381db8986d9d5ce4ebeaf1a8c37e42857c53815e1c1d6d9e",
+      "sha256": "11501fd9ff3801ec813ef9d664504f3b33ac1d64dfd145c883701212c5e4f590",
       "original_id": null,
       "catalog": {
         "kind": "边界",
@@ -7280,7 +7280,7 @@
       "execution": "integration",
       "title": "BLOB 批量新增及更新保留完整字节",
       "section": "事务与数据类型",
-      "sha256": "de648b6fb5d26f22f782c8c2ddf2b2ed36ee2b800e1366ebb6016cedd5ed7fe4",
+      "sha256": "2ed475816f85bd9c848c8223738bce32adec4c0386f5b64f244c2aeb4ea7fc3e",
       "original_id": null,
       "package_role": "adapter-points",
       "previous_class": "KingbaseTestSuite\\ThinkPHP32\\AdapterPoints\\MysqlBinaryFieldTest"
@@ -7303,7 +7303,7 @@
       "execution": "integration",
       "title": "BLOB 十六进制表达式完整写入",
       "section": "事务与数据类型",
-      "sha256": "de648b6fb5d26f22f782c8c2ddf2b2ed36ee2b800e1366ebb6016cedd5ed7fe4",
+      "sha256": "2ed475816f85bd9c848c8223738bce32adec4c0386f5b64f244c2aeb4ea7fc3e",
       "original_id": null,
       "package_role": "adapter-points",
       "previous_class": "KingbaseTestSuite\\ThinkPHP32\\AdapterPoints\\MysqlBinaryFieldTest"
@@ -7487,7 +7487,7 @@
       "execution": "integration",
       "title": "SQL Server 整数、文本和空值的查询返回",
       "section": "事务与数据类型",
-      "sha256": "dcba541ab5d1475c6c8f5e1f2df5dc38c9615cf2395016f6d07840b6f7b00f4d",
+      "sha256": "9e267b4a54d371b0f774674ecf871cd6a8f73fc7ff0cbcabf70eab53d70b7992",
       "original_id": null,
       "package_role": "adapter-points",
       "previous_method": "testSqlsrvScalarReturnTypes"
@@ -7512,7 +7512,7 @@
       "execution": "integration",
       "title": "缺少命名参数时报告绑定错误",
       "section": "SQL生成与执行",
-      "sha256": "e924d990af67428c381db8986d9d5ce4ebeaf1a8c37e42857c53815e1c1d6d9e",
+      "sha256": "11501fd9ff3801ec813ef9d664504f3b33ac1d64dfd145c883701212c5e4f590",
       "original_id": null,
       "package_role": "framework-regression",
       "previous_class": "KingbaseTestSuite\\ThinkPHP32\\FrameworkRegression\\ParameterBindingBoundaryTest"

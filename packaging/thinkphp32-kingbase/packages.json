@@ -1,0 +1,26 @@
+{
+    "packages": {
+        "kingbase/thinkphp32-kingbase": {
+            "1.0.5": {
+                "name": "kingbase/thinkphp32-kingbase",
+                "version": "1.0.5",
+                "type": "library",
+                "description": "KingbaseES database driver for ThinkPHP 3.2.5 using PDO_KDB",
+                "license": "Apache-2.0",
+                "require": {
+                    "php": ">=5.6 <7.0",
+                    "ext-pdo": "*",
+                    "ext-pdo_kdb": "*"
+                },
+                "autoload": {
+                    "classmap": ["src/"]
+                },
+                "bin": ["bin/kingbase-doctor"],
+                "dist": {
+                    "type": "zip",
+                    "url": "https://raw.githubusercontent.com/king-db/thinkphp-3.2-kingbase/3.2.5_kingbase/packaging/thinkphp32-kingbase/dist/thinkphp32-kingbase-1.0.5.zip"
+                }
+            }
+        }
+    }
+}

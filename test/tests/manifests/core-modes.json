@@ -1012,7 +1012,7 @@
       "section": "元数据与主键",
       "scope_note": "金仓 SQL Server 按建表约束核对元数据。",
       "id": "thinkphp3.2.5.sqlserver.SqlServerCoreTest::testPrimaryMetadata",
-      "sha256": "d020c6518705879145171de8efc3fcce54601ea3cef7d416d2b057891f66f383",
+      "sha256": "70b3b4861b091595ceb6526214185763b3534ce554ce73282de07a4e6c71b187",
       "package_role": "adapter-points",
       "previous_class": "KingbaseTestSuite\\ThinkPHP32\\CoreModes\\SqlServer\\SqlServerCoreAdapterTest"
     },
@@ -1026,7 +1026,7 @@
       "section": "元数据与主键",
       "scope_note": "金仓 SQL Server 按建表约束核对元数据。",
       "id": "thinkphp3.2.5.sqlserver.SqlServerCoreTest::testIdentityMetadata",
-      "sha256": "d020c6518705879145171de8efc3fcce54601ea3cef7d416d2b057891f66f383",
+      "sha256": "70b3b4861b091595ceb6526214185763b3534ce554ce73282de07a4e6c71b187",
       "package_role": "adapter-points",
       "previous_class": "KingbaseTestSuite\\ThinkPHP32\\CoreModes\\SqlServer\\SqlServerCoreAdapterTest"
     },

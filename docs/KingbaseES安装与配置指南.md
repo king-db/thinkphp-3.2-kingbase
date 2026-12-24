@@ -151,7 +151,7 @@ PDO驱动列表中应包含`kdb`。
 在已有 ThinkPHP 3.2.5 项目根目录执行以下命令，安装金仓适配插件：
 
 ```bash
-composer config repositories.thinkphp32-kingbase vcs https://github.com/Leec0nAn/ThinkPHP3.2.5-kingbase.git
+composer config repositories.thinkphp32-kingbase composer https://raw.githubusercontent.com/king-db/thinkphp-3.2-kingbase/3.2.5_kingbase/packaging/thinkphp32-kingbase
 composer require kingbase/thinkphp32-kingbase
 ```
 
